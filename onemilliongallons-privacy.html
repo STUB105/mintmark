@@ -6,35 +6,37 @@
 <title>One Million Gallons Privacy Policy</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap">
 <style>
-/* Layout: one readable column, a game-coloured header strip, plain policy text below */
+/* Mint Mark intro look: dark green night, mint coin, Lilita One */
 :root{
-  --bg:#f6f8f4;--fg:#22303a;--muted:#5b6a72;--line:#d9e2da;--accent:#2f8f5b;--band:#e3f1e7;
+  --bg:#0e1f1b;--fg:#eef8f4;--muted:#9fc2b6;--line:#24453c;--accent:#7fe3c1;--band:#15302a;
   --display:"Lilita One","Arial Rounded MT Bold",system-ui,sans-serif;
   --body:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a17;--fg:#e4ece6;--muted:#9fb0a6;--line:#2a3833;--accent:#6fd39a;--band:#17251f;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#111a17;--fg:#e4ece6;--muted:#9fb0a6;--line:#2a3833;--accent:#6fd39a;--band:#17251f;color-scheme:dark}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6}
-.band{background:var(--band);border-bottom:1px solid var(--line)}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#1a352e 0%,#0e1f1b 60%) fixed,#0e1f1b;color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6}
+.band{background:rgba(21,48,42,.6);border-bottom:1px solid var(--line)}
 .wrap{max-width:680px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-header .wrap{padding-block:40px 28px}
-.studio{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0}
-h1{font-family:var(--display);font-weight:400;font-size:clamp(32px,7vw,44px);line-height:1.1;margin:.2em 0 .3em;text-wrap:balance}
+header .wrap{padding-block:32px 28px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);font-family:var(--display);font-size:18px;letter-spacing:.01em}
+.brand .m{color:var(--accent)}
+.stamp{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-size:19px;color:#1f6b55;background:radial-gradient(circle at 35% 30%,#d9fff1 0%,#8fe9c9 45%,#4fbf9b 100%);box-shadow:inset 0 0 0 3px #2f8a6d,0 0 14px rgba(127,227,193,.35)}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(32px,7vw,44px);line-height:1.1;margin:.6em 0 .3em;text-wrap:balance}
 .date{color:var(--muted);margin:0;font-size:14px}
 main .wrap{padding-block:24px 56px}
-h2{font-family:var(--display);font-weight:400;font-size:22px;margin:32px 0 6px;text-wrap:balance}
+h2{font-family:var(--display);font-weight:400;font-size:22px;margin:32px 0 6px;text-wrap:balance;color:var(--fg)}
 p,li{max-width:65ch}
 ul{padding-left:1.2em;margin:.4em 0}
 li{margin:.25em 0}
 a{color:var(--accent);text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.summary{border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin:8px 0 0}
+.summary{border-left:3px solid var(--accent);background:#15302a;border-radius:0 12px 12px 0;padding:12px 16px;margin:8px 0 0}
+.back{display:inline-block;margin-top:36px;font-weight:700}
 </style>
 </head>
 <body>
 
 <header class="band"><div class="wrap">
-  <p class="studio">Mint Mark</p>
+  <a class="brand" href="./"><span class="stamp" aria-hidden="true">M</span><span><span class="m">M</span>int <span class="m">M</span>ark Studios</span></a>
   <h1>One Million Gallons Privacy Policy</h1>
   <p class="date">Last updated October 29, 2026</p>
 </div></header>
@@ -62,6 +64,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
   <h2>Support and contact</h2>
   <p>For help with One Million Gallons or questions about this policy, email Mint Mark at <a href="mailto:mmintmmarkstudios@gmail.com">mmintmmarkstudios@gmail.com</a>. We usually reply within a few days.</p>
+  <a class="back" href="./">&larr; Back to Mint Mark Studios</a>
 </div></main>
 
 </body>
