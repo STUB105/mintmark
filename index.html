@@ -7,18 +7,18 @@
 <meta name="description" content="Mint Mark Studios makes games for PC and iPhone: One Million Gallons on Steam and One Million Gallons Mobile on the App Store.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Figtree:wght@400;600;700&display=swap">
 <style>
 /* Layout: mint stamp header, a featured Steam game, a shelf of iPhone apps, then help */
 :root{
-  --bg:#f2f7f7;--card:#ffffff;--fg:#14221f;--muted:#566a67;--line:#d3e4e1;
-  --mint:#1c8a8f;--mint-soft:#dcf6ef;--chip:#ecf4f2;--intro-bg:#0e1f1b;--intro-mint:#7fe3c1;--soon:#8a6a1e;--soon-bg:#fbf1d9;
-  --display:"Bricolage Grotesque","Arial Rounded MT Bold",system-ui,sans-serif;
+  --bg:#0e1f1b;--card:#15302a;--fg:#eef8f4;--muted:#9fc2b6;--line:#24453c;
+  --mint:#7fe3c1;--mint-soft:#183a32;--chip:#1c3b33;--intro-bg:#0e1f1b;--intro-mint:#7fe3c1;--soon:#e8c56f;--soon-bg:#2d2a17;color-scheme:dark;
+  --display:"Lilita One","Arial Rounded MT Bold",system-ui,sans-serif;
   --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
   --r:18px;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1f1b;--card:#15292a;--fg:#e4f2ef;--muted:#9bb5b0;--line:#24403c;--mint:#7fe3c1;--mint-soft:#173731;--chip:#1b3330;--soon:#e8c56f;--soon-bg:#2d2615;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0e1f1b;--card:#15292a;--fg:#e4f2ef;--muted:#9bb5b0;--line:#24403c;--mint:#7fe3c1;--mint-soft:#173731;--chip:#1b3330;--soon:#e8c56f;--soon-bg:#2d2615;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1f1b;--card:#15302a;--fg:#eef8f4;--muted:#9fc2b6;--line:#24453c;--mint:#7fe3c1;--mint-soft:#183a32;--chip:#1c3b33;--soon:#e8c56f;--soon-bg:#2d2a17;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1f1b;--card:#15302a;--fg:#eef8f4;--muted:#9fc2b6;--line:#24453c;--mint:#7fe3c1;--mint-soft:#183a32;--chip:#1c3b33;--soon:#e8c56f;--soon-bg:#2d2a17;color-scheme:dark}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
@@ -89,11 +89,24 @@ footer{padding-block:36px max(36px,env(safe-area-inset-bottom,0px));color:var(--
 .cta .two-line{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15}
 .chip.out{background:var(--intro-mint);color:var(--intro-bg)}
 @media (max-width:720px){.feature{grid-template-columns:1fr}.feature .cover{min-height:200px}}
+
+/* Mint Mark intro look: dark green night, mint coin, Lilita One */
+body{background:radial-gradient(ellipse at 50% 0%,#1a352e 0%,#0e1f1b 60%) fixed,#0e1f1b}
+h2,h3,.brand b{font-weight:400!important;letter-spacing:.01em!important}
+.stamp{background:radial-gradient(circle at 35% 30%,#d9fff1 0%,#8fe9c9 45%,#4fbf9b 100%)!important;color:#1f6b55!important;box-shadow:inset 0 0 0 3px #2f8a6d,0 0 18px rgba(127,227,193,.35)!important;font-weight:400!important}
+.brand b .m{color:#7fe3c1}
+.cta.store{background:#7fe3c1;color:#0e1f1b}
+.cta.store:hover{background:#d9fff1;color:#0e1f1b}
+.cta.steam{box-shadow:0 0 0 1px #2c4a42}
+.chip.out{background:#7fe3c1;color:#0e1f1b}
+.copy:hover{color:#0e1f1b}
+.help{background:#183a32}
+.card{box-shadow:0 1px 0 rgba(255,255,255,.03) inset}
 </style>
 </head>
 <body>
 <header class="wrap">
-  <a class="brand" href="./" aria-label="Mint Mark Studios home"><span class="stamp" aria-hidden="true">M</span><b>Mint Mark Studios</b></a>
+  <a class="brand" href="./" aria-label="Mint Mark Studios home"><span class="stamp" aria-hidden="true">M</span><b><span class="m">M</span>int <span class="m">M</span>ark Studios</b></a>
   <p class="intro">An independent studio making games for PC and iPhone.</p>
 </header>
 
