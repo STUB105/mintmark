@@ -11,14 +11,14 @@
 <style>
 /* Layout: mint stamp header, a featured Steam game, a shelf of iPhone apps, then help */
 :root{
-  --bg:#f3f7f4;--card:#ffffff;--fg:#17241f;--muted:#5a6b63;--line:#d6e3dc;
-  --mint:#1f9e6e;--mint-soft:#dcf2e7;--chip:#eef3f0;--soon:#8a6a1e;--soon-bg:#fbf1d9;
+  --bg:#f2f7f7;--card:#ffffff;--fg:#14221f;--muted:#566a67;--line:#d3e4e1;
+  --mint:#1c8a8f;--mint-soft:#dcf6ef;--chip:#ecf4f2;--intro-bg:#0e1f1b;--intro-mint:#7fe3c1;--soon:#8a6a1e;--soon-bg:#fbf1d9;
   --display:"Bricolage Grotesque","Arial Rounded MT Bold",system-ui,sans-serif;
   --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
   --r:18px;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1714;--card:#17221e;--fg:#e6efe9;--muted:#9db0a6;--line:#26352f;--mint:#5fd6a3;--mint-soft:#1b3329;--chip:#1e2b26;--soon:#e8c56f;--soon-bg:#2d2615;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f1714;--card:#17221e;--fg:#e6efe9;--muted:#9db0a6;--line:#26352f;--mint:#5fd6a3;--mint-soft:#1b3329;--chip:#1e2b26;--soon:#e8c56f;--soon-bg:#2d2615;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1f1b;--card:#15292a;--fg:#e4f2ef;--muted:#9bb5b0;--line:#24403c;--mint:#7fe3c1;--mint-soft:#173731;--chip:#1b3330;--soon:#e8c56f;--soon-bg:#2d2615;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1f1b;--card:#15292a;--fg:#e4f2ef;--muted:#9bb5b0;--line:#24403c;--mint:#7fe3c1;--mint-soft:#173731;--chip:#1b3330;--soon:#e8c56f;--soon-bg:#2d2615;color-scheme:dark}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
@@ -29,7 +29,7 @@ a:focus-visible,.card:focus-visible{outline:3px solid var(--mint);outline-offset
 header{padding-block:max(28px,env(safe-area-inset-top,0px)) 12px}
 .intro{margin:10px 0 0;color:var(--muted);font-size:16px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg)}
-.stamp{width:44px;height:44px;border-radius:50%;background:var(--mint);color:var(--bg);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:22px;box-shadow:inset 0 0 0 3px var(--bg),0 0 0 2px var(--mint)}
+.stamp{width:44px;height:44px;border-radius:50%;background:var(--intro-bg);color:var(--intro-mint);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:22px;box-shadow:inset 0 0 0 3px var(--intro-bg),0 0 0 2px var(--intro-mint)}
 .brand b{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.01em}
 .hero{padding-block:40px 28px}
 .hero h1{font-family:var(--display);font-weight:800;font-size:clamp(36px,7vw,64px);line-height:1.02;letter-spacing:-.025em;margin:0 0 14px;text-wrap:balance;max-width:16ch}
@@ -87,7 +87,7 @@ footer{padding-block:36px max(36px,env(safe-area-inset-bottom,0px));color:var(--
 .cta.store:hover{background:var(--mint);color:#fff}
 .cta small{display:block;font-size:11px;font-weight:600;opacity:.8;line-height:1}
 .cta .two-line{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15}
-.chip.out{background:var(--mint);color:#fff}
+.chip.out{background:var(--intro-mint);color:var(--intro-bg)}
 @media (max-width:720px){.feature{grid-template-columns:1fr}.feature .cover{min-height:200px}}
 </style>
 </head>
@@ -125,6 +125,7 @@ footer{padding-block:36px max(36px,env(safe-area-inset-bottom,0px));color:var(--
           <span class="chip soon">November 2026</span>
           <h3>One Million Gallons Mobile</h3>
           <p>Drain the whole ocean one bucket at a time. Scoop, sell, upgrade and hire seagull helpers, now on iPhone.</p>
+          <a class="cta store" href="https://apps.apple.com/app/id6832142186" target="_blank" rel="noopener"><span class="two-line"><small>Download now on the</small>App Store</span></a>
           <div class="links"><a href="onemilliongallons-mobile-privacy.html">Privacy &amp; support</a></div>
         </div>
       </article>
